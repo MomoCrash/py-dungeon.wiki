@@ -1,0 +1,1 @@
+Sous licence libre GPL v3+ | Wiki par MomoCrash
